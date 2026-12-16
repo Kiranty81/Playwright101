@@ -1,2 +1,2 @@
 # Playwright101
-Leaerning
+Learning
